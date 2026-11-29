@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Topics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Favorite Topics</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="topic1.html">Skincare</a>
+            <a href="topic2.html">Travel &amp; Places</a>
+            <a href="topic3.html">Food</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Welcome to My Website</h2>
+
+        <p>
+            Welcome to my website. This website explores three topics that I
+            enjoy: skincare, travel and places, and food.
+        </p>
+
+        <p>
+            Each page provides information about one of these topics and
+            includes things that make each topic interesting and enjoyable.
+        </p>
+
+        <h2>Explore My Topics</h2>
+
+        <ul>
+            <li><a href="topic1.html">Skincare</a></li>
+            <li><a href="topic2.html">Travel &amp; Places</a></li>
+            <li><a href="topic3.html">Food</a></li>
+        </ul>
+
+        <section aria-labelledby="quiz-heading">
+            <h2 id="quiz-heading">How Well Do You Know My Favorite Topics?</h2>
+
+            <p>Answer these three questions and see your score!</p>
+
+            <div>
+                <label for="answer1">
+                    1. Which ingredient is commonly used for skin hydration?
+                </label>
+                <input type="text" id="answer1" placeholder="Enter your answer">
+            </div>
+
+            <div>
+                <label for="answer2">
+                    2. What do people use to travel by air?
+                </label>
+                <input type="text" id="answer2" placeholder="Enter your answer">
+            </div>
+
+            <div>
+                <label for="answer3">
+                    3. Which fruit is commonly used to make guacamole?
+                </label>
+                <input type="text" id="answer3" placeholder="Enter your answer">
+            </div>
+
+            <button type="button" id="check-quiz">
+                Check My Answers
+            </button>
+
+            <p id="quiz-result" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Kanchan Adhikari</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
