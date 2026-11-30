@@ -1,12 +1,10 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
-    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -19,7 +17,7 @@
             <a href="topic1.html">Skincare</a>
             <a href="topic2.html">Travel &amp; Places</a>
             <a href="topic3.html">Food</a>
-            <a href="contact.html" aria-current="page">Contact</a>
+            <a href="contact.html">Contact</a>
         </nav>
     </header>
 
@@ -27,53 +25,39 @@
 
         <h2>Skincare Survey</h2>
 
-        <p>
-            Please complete this short survey to share your skincare preferences.
-        </p>
+        <p>Please complete this short survey to share your skincare preferences.</p>
 
-        <form action="https://webhook.site/5b5ba41b-7b66-4552-8739-da1a8d3837f7"
-              method="POST">
+        <form action="https://webhook.site/d36dbfb7-f16b-42cf-9a9d-3c5b88437678" method="POST">
 
             <label for="name">Name:</label>
-            <input type="text" id="name" name="name"
-                   autocomplete="name" required>
-
+            <input type="text" id="name" name="name" required>
             <br><br>
 
             <label for="email">Email:</label>
-            <input type="email" id="email" name="email"
-                   autocomplete="email" required>
-
+            <input type="email" id="email" name="email" required>
             <br><br>
 
             <label for="age">Age:</label>
-            <input type="number" id="age" name="age"
-                   min="1" max="120">
-
+            <input type="number" id="age" name="age" min="1" max="120">
             <br><br>
 
             <label for="phone">Phone:</label>
             <input type="tel"
                    id="phone"
                    name="phone"
-                   autocomplete="tel"
                    pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
                    title="Enter your phone number in the format 123-456-7890">
-
             <br><br>
 
             <label for="date">Favorite skincare routine date:</label>
             <input type="date" id="date" name="date">
-
             <br><br>
 
             <label for="website">Favorite skincare website:</label>
             <input type="url" id="website" name="website">
-
             <br><br>
 
             <label for="skin-type">What is your skin type?</label>
-
             <select id="skin-type" name="skin-type" required>
                 <option value="">-- Please choose one --</option>
                 <option value="dry">Dry</option>
@@ -87,28 +71,21 @@
             <fieldset>
                 <legend>What skincare products do you use?</legend>
 
-                <input type="checkbox" id="cleanser"
-                       name="products" value="cleanser">
+                <input type="checkbox" id="cleanser" name="products" value="cleanser">
                 <label for="cleanser">Cleanser</label>
 
-                <input type="checkbox" id="moisturizer"
-                       name="products" value="moisturizer">
+                <input type="checkbox" id="moisturizer" name="products" value="moisturizer">
                 <label for="moisturizer">Moisturizer</label>
 
-                <input type="checkbox" id="sunscreen"
-                       name="products" value="sunscreen">
+                <input type="checkbox" id="sunscreen" name="products" value="sunscreen">
                 <label for="sunscreen">Sunscreen</label>
-
             </fieldset>
 
             <br>
 
             <label for="comments">Additional comments:</label>
-
             <br>
-
-            <textarea id="comments" name="comments"
-                      rows="5" cols="40"></textarea>
+            <textarea id="comments" name="comments" rows="5" cols="40"></textarea>
 
             <br><br>
 
@@ -137,7 +114,7 @@
 
         <br><br>
 
-        <!-- Decorative image does not need descriptive alt text. -->
+        <!-- Decorative divider used only to separate sections; it does not convey information. -->
         <img src="images/divider.png" alt="">
 
     </main>
@@ -147,5 +124,4 @@
     </footer>
 
 </body>
-
 </html>
